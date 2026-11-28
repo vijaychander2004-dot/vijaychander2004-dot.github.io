@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vijay Chander, résumé</title>
+<meta name="description" content="One-page résumé of Vijay Chander, M.Sc. Analytics at TISS Mumbai.">
+<style>
+@font-face{font-family:"Anek";src:url("fonts/anek-latin-latin-wdth-normal.woff2") format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:"Mukta";src:url("fonts/mukta-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Mukta";src:url("fonts/mukta-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#17213f;--ink-2:#4b5574;--rule:#d8e0ee;--red:#c81f27;--display:"Anek","Arial Narrow",sans-serif;--text:"Mukta",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:#e9edf4}
+body{margin:0;color:var(--ink);font:9.7pt/1.42 var(--text)}
+.bar{max-width:210mm;margin:0 auto;padding:14px 4px;display:flex;flex-wrap:wrap;gap:8px 22px;font:600 15px/1.2 var(--display);font-stretch:92%}
+.bar a{color:var(--ink);padding:8px 0}
+.page{position:relative;width:210mm;min-height:297mm;margin:0 auto 32px;padding:13mm 13mm 11mm 21mm;background:#fff;box-shadow:0 1px 2px rgba(23,33,63,.12)}
+.page::before{content:"";position:absolute;top:0;bottom:0;left:14mm;width:4px;border-left:1px solid var(--red);border-right:1px solid var(--red);opacity:.45}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05}
+header{display:grid;grid-template-columns:1fr auto;gap:6mm;align-items:end;padding-bottom:3.2mm;border-bottom:1.2px solid var(--ink)}
+h1{font-size:27pt;font-stretch:76%;font-weight:760;letter-spacing:-.01em}
+.title{font-family:var(--display);font-stretch:92%;font-weight:500;font-size:11.5pt;margin-top:1.4mm}
+.contact{text-align:right;font-size:9pt;line-height:1.45;color:var(--ink-2)}
+.contact a{color:var(--ink);text-decoration:none}
+.summary{margin:3mm 0 0;font-size:10pt}
+h2{font-size:12.5pt;font-stretch:84%;font-weight:700;margin:4.2mm 0 1.4mm;padding-bottom:.8mm;border-bottom:.8px solid var(--rule)}
+.role{display:grid;grid-template-columns:1fr auto;gap:4mm;align-items:baseline;margin-top:2mm}
+.role h3{font-size:11pt;font-stretch:88%;font-weight:650}
+.role h3 span{font-weight:450;color:var(--ink-2)}
+.role .when{font-family:var(--display);font-stretch:90%;font-weight:500;font-size:9.5pt;color:var(--ink-2);white-space:nowrap}
+ul{margin:.8mm 0 0;padding-left:4.2mm}
+li{margin:.55mm 0}
+li::marker{color:var(--red)}
+b{font-weight:600}
+table{width:100%;border-collapse:collapse}
+td{padding:.9mm 3mm .9mm 0;vertical-align:top;border-bottom:.6px solid var(--rule)}
+td.yr{width:17mm;font-family:var(--display);font-stretch:88%;font-weight:600;color:var(--ink-2);white-space:nowrap}
+td.g{text-align:right;white-space:nowrap;padding-right:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+p{margin:0}
+.muted{color:var(--ink-2)}
+@media screen and (max-width:820px){
+  .page{width:auto;min-height:0;margin:0 0 24px;padding:24px 18px 24px 30px}
+  .page::before{left:12px}
+  header{grid-template-columns:1fr}.contact{text-align:left}
+  .two{grid-template-columns:1fr}
+  body{font-size:15px}
+}
+@page{size:A4;margin:0}
+@media print{html{background:#fff}.bar{display:none}.page{margin:0;box-shadow:none;width:210mm;height:297mm;overflow:hidden}}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="Résumé actions">
+  <a href="index.html">Back to the portfolio</a>
+  <a href="resume.pdf" id="pdf-link" download>Download as PDF</a>
+</nav>
+<main class="page">
+  <header>
+    <div>
+      <h1>Vijay Chander</h1>
+      <p class="title">M.Sc. Analytics, Tata Institute of Social Sciences, Mumbai (2025–27)</p>
+    </div>
+    <p class="contact">
+      Mumbai, India<br>
+      <a href="mailto:vijaychander2004@gmail.com">vijaychander2004@gmail.com</a><br>
+      <a href="https://www.linkedin.com/in/vijay-chander-16182433b">linkedin.com/in/vijay-chander-16182433b</a><br>
+      <a href="https://github.com/vijaychander2004-dot">github.com/vijaychander2004-dot</a>
+    </p>
+  </header>
+  <p class="summary">I find the slow, manual step in a process and build the tool that removes it: a QR repair-tracking app at Nokia, and a repayment verification platform now in production at Mintifi.</p>
+
+  <h2>Experience</h2>
+  <div class="role"><h3>Mintifi Finserve <span>Data Science Intern, Mumbai</span></h3><span class="when">May – Aug 2026</span></div>
+  <ul>
+    <li>Built an <b>11-module repayment verification platform</b> (Python, FastAPI, Next.js, React, TypeScript) that replaced a multi-step Excel review; now in production across the office network.</li>
+    <li>Designed <b>name normalisation for Indian names</b> and a matching cascade (exact, RapidFuzz, partial, phonetic) feeding a rule engine that labels every payment with its reason.</li>
+    <li>Grouped unclear payments by payer in a <b>keyboard-first workbench</b> and proposed <b>Trust History</b> to reuse verified decisions, sharply cutting manual review and the monthly cycle.</li>
+    <li>Automated investigation letters, email and WhatsApp files in minutes; added logins, role-based access and audit logs.</li>
+    <li>Self-initiated a <b>WhatsApp campaign and support platform</b> on Meta's Cloud API (campaign wizard, webhook tracking, shared inbox), tested on live WhatsApp; also built a dealer-data scraper (Selenium, Playwright).</li>
+  </ul>
+  <div class="role"><h3>Nokia Networks, Repair Centre <span>Business Intelligence Intern, Gurugram</span></h3><span class="when">Dec 2025 – Jan 2026</span></div>
+  <ul>
+    <li>Spotted paper traveller sheets as a bottleneck while shadowing repairs, proposed a fix and built it in three weeks: a <b>QR-based Digital Traveller System</b> (React, Firebase) across nine stations.</li>
+    <li>Scan-to-fill unit details, station checklists, retest logic, live status, a one-click PDF traveller, a dashboard and Excel export.</li>
+    <li>Reached <b>version 1.4.5</b> through feedback rounds with engineers and presented it to senior engineers and operations; automated an attendance report in Power BI.</li>
+  </ul>
+
+  <h2>Selected projects</h2>
+  <ul>
+    <li><b>Portfolio performance and risk monitor</b> (Excel, Python): realised versus expected variance, Sharpe ratio and Monte Carlo paths for three 10-stock strategies.</li>
+    <li><b>MIS dashboard integration</b> (Python): reconciles mismatched MIS, AOP and business-model files and automates variances, YTD figures and dashboards.</li>
+    <li><b>Household consumption in India</b> (R, NSSO data) and an <b>employee attrition dashboard</b> (Power BI).</li>
+  </ul>
+
+  <h2>Education</h2>
+  <table>
+    <tr><td class="yr">2025–27</td><td>M.Sc. Analytics, Tata Institute of Social Sciences (TISS), Mumbai</td><td class="g">SGPA 8.82</td></tr>
+    <tr><td class="yr">2022–25</td><td>B.Sc. Mathematics, Vidya Prakash Mahavidyalaya, CSJM University, Kanpur</td><td class="g">CGPA 8.30</td></tr>
+    <tr><td class="yr">2022</td><td>Class XII, CBSE, Vivekanand Vidyapeeth</td><td class="g">93.83%</td></tr>
+    <tr><td class="yr">2020</td><td>Class X, CBSE, Vivekanand Vidyapeeth</td><td class="g">90%</td></tr>
+  </table>
+
+  <div class="two">
+    <section>
+      <h2>Skills</h2>
+      <p><b>Build:</b> Python, FastAPI, React, Next.js, TypeScript, Firebase, REST APIs, webhooks</p>
+      <p><b>Data:</b> SQL, pandas, NumPy, scikit-learn, RapidFuzz, R, web scraping</p>
+      <p><b>Report:</b> Power BI, Tableau, Excel modelling, Monte Carlo simulation</p>
+      <p><b>Responsibility:</b> Executive Member, Preparation Committee, TISS</p>
+    </section>
+    <section>
+      <h2>Certifications, 2025</h2>
+      <p>Python for Data Science (IIT Madras), DBMS (IIT Kharagpur), Supply Chain Analytics (IIT Roorkee), Business and Sustainable Development (IIT Bombay), Marketing Management (IIT Kanpur), all on SWAYAM; Lean Six Sigma Green Belt (Grant Thornton Bharat); Business Analytics (Finlatics); Excel Basics for Data Science (IBM).</p>
+    </section>
+  </div>
+</main>
+<script>
+{
+  /* Hide the PDF link where the file isn't published alongside this page */
+  const link = document.getElementById('pdf-link');
+  if (link && location.protocol.startsWith('http')) {
+    fetch('resume.pdf', { method: 'HEAD' }).then((r) => { if (!r.ok) link.remove(); }).catch(() => link.remove());
+  }
+}
+</script>
+</body>
+</html>
